@@ -13,14 +13,22 @@ This project demonstrates how to integrate **JSONPlaceholder REST API** with SAP
 **API Provider:** JSONPlaceholder
 **Base URL:**
 `https://jsonplaceholder.typicode.com`
+
 **Endpoint:**
 `GET https://jsonplaceholder.typicode.com/posts`
+
 **Authentication:** Not Required
+
 **Response:** JSON
+
 **Description:** Retrieves a collection of 100 sample posts containing post ID, user ID, title, and body.
+
 **Single Post Endpoint:**
+
 `GET https://jsonplaceholder.typicode.com/posts/{id}`
+
 Example:
+
 `https://jsonplaceholder.typicode.com/posts/1`
 
 ## ✨ Features
