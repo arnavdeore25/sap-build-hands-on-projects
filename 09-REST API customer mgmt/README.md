@@ -25,6 +25,39 @@ The app uses Xano API resources for CRUD operations and SAP Build Apps data vari
 - Use SAP Build Apps data variables and page variables
 - Demonstrate POST, GET, PUT, and DELETE REST requests
 
+## Xano API Details
+
+**API Provider:** Xano
+
+**API Resource:** `Xano`
+
+**Example Base URL:**
+`https://x8ki-letl-twmt.n7.xano.io/api/ieMMuYy91`
+
+**Example Create Endpoint:**
+`POST https://x8ki-letl-twmt.n7.xano.io/api/ieMMuYy91/customer_new`
+
+The create request sends customer fields such as name and email to Xano. The project is configured with additional GET, PUT, and DELETE REST resources for reading and managing customer records.
+
+> Replace the example API URLs and endpoints with the URLs generated for your own Xano workspace and API group.
+
+## Data Model
+
+Each customer record contains:
+
+- `Name`
+- `Email`
+
+Typical API operations used by the application:
+
+| Operation | Method | Purpose |
+|---|---|---|
+| Get customers | GET | Retrieve all customer records |
+| Create customer | POST | Add a customer with name and email |
+| Get customer | GET | Retrieve a selected customer record |
+| Update customer | PUT | Update the customer's email or other fields |
+| Delete customer | DELETE | Remove the selected customer record |
+
 ## SAP Build Apps Implementation
 
 The project uses the following SAP Build Apps concepts:
