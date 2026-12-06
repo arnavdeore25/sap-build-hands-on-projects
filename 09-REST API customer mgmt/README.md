@@ -25,3 +25,53 @@ The app uses Xano API resources for CRUD operations and SAP Build Apps data vari
 - Use SAP Build Apps data variables and page variables
 - Demonstrate POST, GET, PUT, and DELETE REST requests
 
+## SAP Build Apps Implementation
+
+The project uses the following SAP Build Apps concepts:
+
+- Direct REST API integration
+- Xano data resource
+- Data variables
+- Page variables
+- Create record action
+- Component tap event
+- Repeat/list binding
+- Navigation and page data
+- Success toast dialog
+
+The main screen contains the customer name and email input fields, a **Create** button, and a list of existing customer records. Selecting a customer navigates to the details page, where the selected record is available for update or deletion.
+
+## Screenshots
+
+### Customer Home and Create Screen
+
+![Customer home screen](screenshots/app/home%20screen.png)
+
+### Create Customer
+
+![Create customer](screenshots/app/create.png)
+
+### Update and Delete Customer
+
+![Update customer](screenshots/app/update.png)
+
+### Xano REST Integration Configuration
+
+![REST API configuration](screenshots/lobby/config.png)
+
+### Data Variables
+
+![Customer data variables](screenshots/lobby/Data%20variables.png)
+
+### Page Variables
+
+![Customer page variables](screenshots/lobby/Page%20variables.png)
+
+### Application Logic Canvas
+
+![Customer application logic](screenshots/lobby/canvas.png)
+
+
+## Purpose
+
+This project was created as a hands-on learning exercise to understand external REST API integration in SAP Build Apps. It demonstrates how a low-code frontend can connect to a Xano backend and perform complete customer CRUD operations.
