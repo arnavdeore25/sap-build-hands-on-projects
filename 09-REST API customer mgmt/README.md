@@ -71,6 +71,36 @@ The main screen contains the customer name and email input fields, a **Create** 
 
 ![Customer application logic](screenshots/lobby/canvas.png)
 
+## Setup
+
+1. Create a Xano workspace and database table for customers.
+2. Add `name` and `email` fields to the customer table.
+3. Create Xano API endpoints for:
+   - Getting customer records
+   - Creating a customer
+   - Getting one customer
+   - Updating a customer
+   - Deleting a customer
+4. Import `REST API customer mgmt.mtar` into SAP Build Apps.
+5. Open the **Integrations** tab.
+6. Configure the REST API resource using the Xano API base URL.
+7. Add the required endpoints and HTTP methods.
+8. Map the API response fields to the customer data variables.
+9. Update the create, update, and delete logic to use the configured Xano resources.
+10. Preview the application and test the complete CRUD flow.
+
+## Built With
+
+- SAP Build Apps
+- Xano
+- Direct REST API Integration
+- JavaScript Object Notation (JSON)
+- GET, POST, PUT, and DELETE Requests
+- Data Variables
+- Page Variables
+- Logic Canvas
+- Data Binding
+
 
 ## Purpose
 
